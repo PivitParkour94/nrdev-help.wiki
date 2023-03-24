@@ -4,7 +4,7 @@ Images are created as essentially automatically provisioned computers (Linux/win
 
 The benefit of Docker images is you never have an inconsistent state between your version of an image and someone else's. No more "it works on my machine 🤷‍♂️" situations!
 
-Docker has a whole list of community built and maintained Docker images for all sorts of tasks/purposes, from MySQL and Apache servers to Minecraft servers.
+Docker has a whole [list of community built and maintained Docker images](https://hub.docker.com/) for all sorts of tasks/purposes, from [MySQL](https://hub.docker.com/_/mysql) and [Apache servers](https://hub.docker.com/_/httpd) to [Minecraft servers](https://hub.docker.com/r/itzg/minecraft-server).
 
 Once you understand what a Docker image is, you might want to ask "Ok, so if this magical pre provisioned computer exists, where do I access it?". That's where Docker containers come in. A Docker container is a running version of the docker image.
 
